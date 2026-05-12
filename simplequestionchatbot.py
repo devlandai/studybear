@@ -4,13 +4,13 @@ import mysql.connector
 db = mysql.connector.connect(
     host="yamabiko.proxy.rlwy.net", 
     user="root",
-    password="hZLMmUtauZcewYHHDGoVkTHtrzEOgjXD",
+    password="",
     database="railway",
     port="34868"
 )
 cursor = db.cursor()
 
-key = "AIzaSyDSF-4p-VQTn5flOH-XrViRKMXZ3pjeqNs"
+key = ""
 client = genai.Client(api_key=key)
 
 cursor.execute("SELECT * FROM questions")
