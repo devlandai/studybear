@@ -10,7 +10,7 @@ db = mysql.connector.connect(
 )
 cursor = db.cursor()
 
-key = "AIzaSyB7KX3AS0y4Hx1Iu5THXE1wf-qmGquATJM"
+key = ""
 client = genai.Client(api_key=key)
 
 def get_questions(): 
